@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="邯郸本地便民导航站 - 一站式本地生活服务导航平台，提供政府服务、社保医保、交通出行、车辆服务、医疗健康等便民服务链接">
+    <meta name="keywords" content="邯郸,便民服务,导航,政府服务,社保医保,交通出行,车辆服务,医疗健康">
+    <meta name="author" content="邯郸便民导航">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph标签 -->
+    <meta property="og:title" content="邯郸便民导航 - 您的本地生活服务助手">
+    <meta property="og:description" content="邯郸本地便民导航站 - 一站式本地生活服务导航平台">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://your-domain.com/">
+    <meta property="og:image" content="https://your-domain.com/favicon.svg">
+    <meta property="og:locale" content="zh_CN">
+    
+    <!-- Twitter Card标签 -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="邯郸便民导航 - 您的本地生活服务助手">
+    <meta name="twitter:description" content="邯郸本地便民导航站 - 一站式本地生活服务导航平台">
+    
+    <title>邯郸便民导航 - 您的本地生活服务助手</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- 百度统计代码占位 -->
+    <!-- <script>
+    var _hmt = _hmt || [];
+    (function() {
+      var hm = document.createElement("script");
+      hm.src = "https://hm.baidu.com/hm.js?YOUR_BAIDU_ANALYTICS_ID";
+      var s = document.getElementsByTagName("script")[0]; 
+      s.parentNode.insertBefore(hm, s);
+    })();
+    </script> -->
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>邯郸便民导航</h1>
+                <p class="slogan">一站式本地生活服务导航平台</p>
+            </div>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="搜索服务..." autocomplete="off">
+                <button type="button" id="searchBtn">搜索</button>
+            </div>
+        </div>
+    </header>
+
+    <nav class="nav-categories">
+        <div class="container">
+            <ul class="category-tabs" id="categoryTabs">
+                <li class="active" data-category="all">全部</li>
+                <li data-category="government">政府服务</li>
+                <li data-category="social">社保医保</li>
+                <li data-category="traffic">交通出行</li>
+                <li data-category="vehicle">车辆服务</li>
+                <li data-category="medical">医疗健康</li>
+                <li data-category="education">教育考试</li>
+                <li data-category="life">生活服务</li>
+                <li data-category="guide">办事指南</li>
+                <li data-category="emergency">紧急电话</li>
+                <li data-category="entertainment">吃喝玩乐</li>
+                <li data-category="business">企业服务</li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="container">
+            <!-- 政府服务 -->
+            <section class="category-section" data-category="government">
+                <h2 class="category-title">
+                    <span class="icon">🏛️</span>
+                    政府服务
+                </h2>
+                <div class="links-grid">
+                    <a href="https://www.hd.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>邯郸市人民政府官网</h3>
+                        <p>邯郸市政府门户网站</p>
+                    </a>
+                    <a href="http://hd.hbzwfw.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>邯郸市政务服务网</h3>
+                        <p>网上办事大厅</p>
+                    </a>
+                    <a href="http://hebei.chinatax.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>河北省税务局官网</h3>
+                        <p>税务网上办理</p>
+                    </a>
+                    <a href="https://scjg.hd.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>邯郸市市场监督管理局</h3>
+                        <p>营业执照办理</p>
+                    </a>
+                    <a href="http://gaj.hd.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>邯郸市公安局</h3>
+                        <p>公安业务办理</p>
+                    </a>
+                    <a href="https://www.hd.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>邯郸市民政局</h3>
+                        <p>民政业务办理</p>
+                    </a>
+                    <a href="https://jyj.hd.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>邯郸市教育局</h3>
+                        <p>教育政策信息</p>
+                    </a>
+                    <a href="http://rsj.hd.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>邯郸市人力资源和社会保障局</h3>
+                        <p>就业社保服务</p>
+                    </a>
+                    <a href="https://housefund.hd.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>邯郸市住房公积金管理中心</h3>
+                        <p>公积金查询办理</p>
+                    </a>
+                    <a href="http://zrgh.hd.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>邯郸市自然资源和规划局</h3>
+                        <p>土地规划服务</p>
+                    </a>
+                    <a href="https://sthj.hd.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>邯郸市生态环境局</h3>
+                        <p>环保业务办理</p>
+                    </a>
+                    <a href="http://jtj.hd.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>邯郸市交通运输局</h3>
+                        <p>交通运输服务</p>
+                    </a>
+                </div>
+            </section>
+
+            <!-- 社保医保 -->
+            <section class="category-section" data-category="social">
+                <h2 class="category-title">
+                    <span class="icon">🏥</span>
+                    社保医保
+                </h2>
+                <div class="links-grid">
+                    <a href="http://rsj.hd.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>邯郸市社保网上服务大厅</h3>
+                        <p>社保业务网上办理</p>
+                    </a>
+                    <a href="https://he.12333.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>河北省社保公共服务平台</h3>
+                        <p>省级社保服务</p>
+                    </a>
+                    <a href="https://www.hd.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>邯郸市医保局官网</h3>
+                        <p>医保政策信息</p>
+                    </a>
+                    <a href="http://ylbzj.hebei.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>河北省医保公共服务平台</h3>
+                        <p>医保网上办理</p>
+                    </a>
+                    <a href="https://www.12333.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>全国人社政务服务平台</h3>
+                        <p>人社部官方服务平台</p>
+                    </a>
+                    <a href="https://fuwu.nhsa.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>医保电子凭证激活</h3>
+                        <p>激活医保电子凭证</p>
+                    </a>
+                    <a href="https://he.12333.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>社保缴费记录查询</h3>
+                        <p>查询社保缴费明细</p>
+                    </a>
+                    <a href="http://ylbzj.hebei.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>医保报销查询</h3>
+                        <p>查询医保报销记录</p>
+                    </a>
+                    <a href="http://ylbzj.hebei.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>异地就医备案</h3>
+                        <p>异地就医网上备案</p>
+                    </a>
+                    <a href="https://he.12333.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>退休人员待遇查询</h3>
+                        <p>查询退休待遇信息</p>
+                    </a>
+                </div>
+            </section>
+
+            <!-- 交通出行 -->
+            <section class="category-section" data-category="traffic">
+                <h2 class="category-title">
+                    <span class="icon">🚗</span>
+                    交通出行
+                </h2>
+                <div class="links-grid">
+                    <a href="http://gaj.hd.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>邯郸市公安局交通警察支队</h3>
+                        <p>交管业务办理</p>
+                    </a>
+                    <a href="https://www.122.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>交管12123官网</h3>
+                        <p>交通安全综合服务</p>
+                    </a>
+                    <a href="https://www.hdbus.net/" target="_blank" rel="noopener" class="link-card">
+                        <h3>邯郸公交集团官网</h3>
+                        <p>公交线路查询</p>
+                    </a>
+                    <a href="https://web.chelaile.net.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>邯郸公交实时查询</h3>
+                        <p>实时公交到站信息</p>
+                    </a>
+                    <a href="https://www.hdbus.net/" target="_blank" rel="noopener" class="link-card">
+                        <h3>邯郸长途汽车站官网</h3>
+                        <p>长途客运服务</p>
+                    </a>
+                    <a href="https://www.12306.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>邯郸火车站官网</h3>
+                        <p>火车票购票查询</p>
+                    </a>
+                    <a href="https://www.12306.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>邯郸东站（高铁站）官网</h3>
+                        <p>高铁票购票查询</p>
+                    </a>
+                    <a href="http://www.hdairport.net/" target="_blank" rel="noopener" class="link-card">
+                        <h3>邯郸机场官网</h3>
+                        <p>航班信息查询</p>
+                    </a>
+                    <a href="https://www.didiglobal.com/" target="_blank" rel="noopener" class="link-card">
+                        <h3>网约车服务（滴滴）</h3>
+                        <p>网约车出行服务</p>
+                    </a>
+                    <a href="https://www.amap.com/" target="_blank" rel="noopener" class="link-card">
+                        <h3>邯郸停车缴费</h3>
+                        <p>智慧停车服务</p>
+                    </a>
+                </div>
+            </section>
+
+            <!-- 车辆服务 -->
+            <section class="category-section" data-category="vehicle">
+                <h2 class="category-title">
+                    <span class="icon">🚙</span>
+                    车辆服务
+                </h2>
+                <div class="links-grid">
+                    <a href="https://he.122.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>车辆违章查询</h3>
+                        <p>查询车辆违章记录</p>
+                    </a>
+                    <a href="https://he.122.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>驾驶证记分查询</h3>
+                        <p>查询驾驶证记分</p>
+                    </a>
+                    <a href="https://he.122.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>机动车年检预约</h3>
+                        <p>在线预约年检</p>
+                    </a>
+                    <a href="https://he.122.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>驾驶证换证预约</h3>
+                        <p>在线预约换证</p>
+                    </a>
+                    <a href="https://he.122.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>车辆上牌预约</h3>
+                        <p>在线预约上牌</p>
+                    </a>
+                    <a href="http://gaj.hd.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>邯郸车管所官网</h3>
+                        <p>车辆管理业务</p>
+                    </a>
+                    <a href="http://gaj.hd.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>邯郸各车管所地址电话</h3>
+                        <p>车管所网点信息</p>
+                    </a>
+                    <a href="https://he.122.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>二手车过户流程</h3>
+                        <p>二手车过户指南</p>
+                    </a>
+                    <a href="https://he.122.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>交强险查询</h3>
+                        <p>查询交强险信息</p>
+                    </a>
+                    <a href="http://hebei.chinatax.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>车船税缴纳</h3>
+                        <p>在线缴纳车船税</p>
+                    </a>
+                </div>
+            </section>
+
+            <!-- 医疗健康 -->
+            <section class="category-section" data-category="medical">
+                <h2 class="category-title">
+                    <span class="icon">⚕️</span>
+                    医疗健康
+                </h2>
+                <div class="links-grid">
+                    <a href="https://www.hdzxyy.com/" target="_blank" rel="noopener" class="link-card">
+                        <h3>邯郸市中心医院</h3>
+                        <p>三甲综合医院</p>
+                    </a>
+                    <a href="http://www.hdsdyyy.com/" target="_blank" rel="noopener" class="link-card">
+                        <h3>邯郸市第一医院</h3>
+                        <p>三甲综合医院</p>
+                    </a>
+                    <a href="http://www.hbgdfy.com/" target="_blank" rel="noopener" class="link-card">
+                        <h3>河北工程大学附属医院</h3>
+                        <p>三甲综合医院</p>
+                    </a>
+                    <a href="https://www.hdszyy.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>邯郸市中医院</h3>
+                        <p>三甲中医医院</p>
+                    </a>
+                    <a href="https://www.handanfuyou.com/" target="_blank" rel="noopener" class="link-card">
+                        <h3>邯郸市妇幼保健院</h3>
+                        <p>妇幼专科医院</p>
+                    </a>
+                    <a href="https://www.hdszxyjhyy.com/" target="_blank" rel="noopener" class="link-card">
+                        <h3>邯郸市中西医结合医院</h3>
+                        <p>中西医结合医院</p>
+                    </a>
+                    <a href="http://www.hdcdc.com/" target="_blank" rel="noopener" class="link-card">
+                        <h3>邯郸市疾控中心</h3>
+                        <p>疾病预防控制</p>
+                    </a>
+                    <a href="tel:120" class="link-card">
+                        <h3>邯郸市120急救中心</h3>
+                        <p>急救电话：120</p>
+                    </a>
+                    <a href="https://www.hdzxyy.com/" target="_blank" rel="noopener" class="link-card">
+                        <h3>预约挂号统一平台</h3>
+                        <p>在线预约挂号</p>
+                    </a>
+                    <a href="http://www.hdcdc.com/" target="_blank" rel="noopener" class="link-card">
+                        <h3>疫苗接种查询预约</h3>
+                        <p>疫苗预约服务</p>
+                    </a>
+                </div>
+            </section>
+
+            <!-- 教育考试 -->
+            <section class="category-section" data-category="education">
+                <h2 class="category-title">
+                    <span class="icon">📚</span>
+                    教育考试
+                </h2>
+                <div class="links-grid">
+                    <a href="https://jyj.hd.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>邯郸市教育局官网</h3>
+                        <p>教育政策信息</p>
+                    </a>
+                    <a href="https://jyj.hd.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>邯郸市教育考试院</h3>
+                        <p>考试报名查询</p>
+                    </a>
+                    <a href="https://www.hebeea.edu.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>河北省教育考试院</h3>
+                        <p>省级考试服务</p>
+                    </a>
+                    <a href="https://gk.hebeea.edu.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>河北高考服务平台</h3>
+                        <p>高考报名查询</p>
+                    </a>
+                    <a href="https://jyj.hd.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>中小学招生入学服务平台</h3>
+                        <p>入学报名服务</p>
+                    </a>
+                    <a href="http://ntce.neea.edu.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>教师资格证考试</h3>
+                        <p>教师资格证报名</p>
+                    </a>
+                    <a href="https://www.cltt.org/" target="_blank" rel="noopener" class="link-card">
+                        <h3>普通话水平测试</h3>
+                        <p>普通话考试报名</p>
+                    </a>
+                    <a href="https://zk.hebeea.edu.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>自学考试</h3>
+                        <p>自考报名查询</p>
+                    </a>
+                    <a href="https://ckxx.hebeea.edu.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>成人高考</h3>
+                        <p>成考报名查询</p>
+                    </a>
+                    <a href="https://xk.hebeea.edu.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>高中学业水平考试</h3>
+                        <p>学考报名查询</p>
+                    </a>
+                </div>
+            </section>
+
+            <!-- 生活服务 -->
+            <section class="category-section" data-category="life">
+                <h2 class="category-title">
+                    <span class="icon">🏠</span>
+                    生活服务
+                </h2>
+                <div class="links-grid">
+                    <a href="http://www.hdzls.com.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>水费缴纳</h3>
+                        <p>在线缴纳水费</p>
+                    </a>
+                    <a href="https://www.95598.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>电费缴纳</h3>
+                        <p>国家电网缴费平台</p>
+                    </a>
+                    <a href="https://www.amap.com/" target="_blank" rel="noopener" class="link-card">
+                        <h3>燃气费缴纳</h3>
+                        <p>微信/支付宝生活缴费</p>
+                    </a>
+                    <a href="https://www.amap.com/" target="_blank" rel="noopener" class="link-card">
+                        <h3>暖气费缴纳</h3>
+                        <p>微信/支付宝生活缴费</p>
+                    </a>
+                    <a href="https://www.amap.com/" target="_blank" rel="noopener" class="link-card">
+                        <h3>有线电视缴费</h3>
+                        <p>微信/支付宝生活缴费</p>
+                    </a>
+                    <a href="https://www.10010.com/" target="_blank" rel="noopener" class="link-card">
+                        <h3>宽带业务办理</h3>
+                        <p>宽带办理服务</p>
+                    </a>
+                    <a href="https://www.kuaidi100.com/" target="_blank" rel="noopener" class="link-card">
+                        <h3>快递查询</h3>
+                        <p>快递物流查询</p>
+                    </a>
+                    <a href="https://www.kuaidi100.com/" target="_blank" rel="noopener" class="link-card">
+                        <h3>快递网点查询</h3>
+                        <p>附近快递网点</p>
+                    </a>
+                    <a href="https://www.amap.com/" target="_blank" rel="noopener" class="link-card">
+                        <h3>开锁换锁</h3>
+                        <p>正规开锁服务</p>
+                    </a>
+                    <a href="https://www.amap.com/" target="_blank" rel="noopener" class="link-card">
+                        <h3>家政服务</h3>
+                        <p>家政保洁服务</p>
+                    </a>
+                </div>
+            </section>
+
+            <!-- 办事指南 -->
+            <section class="category-section" data-category="guide">
+                <h2 class="category-title">
+                    <span class="icon">📋</span>
+                    办事指南
+                </h2>
+                <div class="links-grid">
+                    <a href="http://gaj.hd.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>身份证办理指南</h3>
+                        <p>身份证办理流程</p>
+                    </a>
+                    <a href="http://gaj.hd.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>护照办理指南</h3>
+                        <p>护照申请流程</p>
+                    </a>
+                    <a href="http://gaj.hd.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>港澳通行证办理指南</h3>
+                        <p>港澳通行证申请</p>
+                    </a>
+                    <a href="http://gaj.hd.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>居住证办理指南</h3>
+                        <p>居住证申请流程</p>
+                    </a>
+                    <a href="https://www.hd.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>结婚证办理指南</h3>
+                        <p>婚姻登记流程</p>
+                    </a>
+                    <a href="https://www.hd.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>离婚证办理指南</h3>
+                        <p>离婚登记流程</p>
+                    </a>
+                    <a href="https://www.hd.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>出生证明办理指南</h3>
+                        <p>出生证明办理</p>
+                    </a>
+                    <a href="http://gaj.hd.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>户口迁移指南</h3>
+                        <p>户口迁移流程</p>
+                    </a>
+                    <a href="https://scjg.hd.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>营业执照办理指南</h3>
+                        <p>营业执照申请</p>
+                    </a>
+                    <a href="https://housefund.hd.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>公积金提取指南</h3>
+                        <p>公积金提取流程</p>
+                    </a>
+                </div>
+            </section>
+
+            <!-- 紧急电话 -->
+            <section class="category-section" data-category="emergency">
+                <h2 class="category-title">
+                    <span class="icon">🆘</span>
+                    紧急电话
+                </h2>
+                <div class="links-grid emergency-grid">
+                    <a href="tel:110" class="link-card emergency-card">
+                        <h3>报警电话</h3>
+                        <p class="phone-number">110</p>
+                    </a>
+                    <a href="tel:120" class="link-card emergency-card">
+                        <h3>急救电话</h3>
+                        <p class="phone-number">120</p>
+                    </a>
+                    <a href="tel:119" class="link-card emergency-card">
+                        <h3>火警电话</h3>
+                        <p class="phone-number">119</p>
+                    </a>
+                    <a href="tel:122" class="link-card emergency-card">
+                        <h3>交通事故</h3>
+                        <p class="phone-number">122</p>
+                    </a>
+                    <a href="tel:966566" class="link-card emergency-card">
+                        <h3>供水抢修</h3>
+                        <p class="phone-number">966566</p>
+                    </a>
+                    <a href="tel:95598" class="link-card emergency-card">
+                        <h3>供电抢修</h3>
+                        <p class="phone-number">95598</p>
+                    </a>
+                    <a href="tel:95158" class="link-card emergency-card">
+                        <h3>燃气抢修</h3>
+                        <p class="phone-number">95158</p>
+                    </a>
+                    <a href="tel:12315" class="link-card emergency-card">
+                        <h3>消费者投诉</h3>
+                        <p class="phone-number">12315</p>
+                    </a>
+                    <a href="tel:12345" class="link-card emergency-card">
+                        <h3>市长热线</h3>
+                        <p class="phone-number">12345</p>
+                    </a>
+                    <a href="tel:12369" class="link-card emergency-card">
+                        <h3>环保举报</h3>
+                        <p class="phone-number">12369</p>
+                    </a>
+                </div>
+            </section>
+
+            <!-- 吃喝玩乐 -->
+            <section class="category-section" data-category="entertainment">
+                <h2 class="category-title">
+                    <span class="icon">🎉</span>
+                    吃喝玩乐
+                </h2>
+                <div class="links-grid">
+                    <a href="https://www.meituan.com/" target="_blank" rel="noopener" class="link-card">
+                        <h3>美团邯郸</h3>
+                        <p>本地生活服务</p>
+                    </a>
+                    <a href="https://www.ele.me/" target="_blank" rel="noopener" class="link-card">
+                        <h3>饿了么邯郸</h3>
+                        <p>外卖订餐服务</p>
+                    </a>
+                    <a href="https://www.meituan.com/" target="_blank" rel="noopener" class="link-card">
+                        <h3>邯郸各大商场</h3>
+                        <p>商场购物信息</p>
+                    </a>
+                    <a href="https://www.maoyan.com/" target="_blank" rel="noopener" class="link-card">
+                        <h3>邯郸电影院</h3>
+                        <p>电影票购票</p>
+                    </a>
+                    <a href="https://www.ctrip.com/" target="_blank" rel="noopener" class="link-card">
+                        <h3>邯郸景区门票</h3>
+                        <p>景点门票预订</p>
+                    </a>
+                    <a href="https://www.ctrip.com/" target="_blank" rel="noopener" class="link-card">
+                        <h3>邯郸酒店预订</h3>
+                        <p>酒店住宿预订</p>
+                    </a>
+                    <a href="https://www.dianping.com/" target="_blank" rel="noopener" class="link-card">
+                        <h3>邯郸美食推荐</h3>
+                        <p>本地美食攻略</p>
+                    </a>
+                    <a href="https://www.meituan.com/" target="_blank" rel="noopener" class="link-card">
+                        <h3>邯郸本地团购</h3>
+                        <p>优惠团购信息</p>
+                    </a>
+                </div>
+            </section>
+
+            <!-- 企业服务 -->
+            <section class="category-section" data-category="business">
+                <h2 class="category-title">
+                    <span class="icon">🏢</span>
+                    企业服务
+                </h2>
+                <div class="links-grid">
+                    <a href="https://www.gsxt.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>国家企业信用信息公示系统</h3>
+                        <p>企业信息查询</p>
+                    </a>
+                    <a href="http://scjg.hebei.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>河北省市场监督管理局网上办事大厅</h3>
+                        <p>企业登记服务</p>
+                    </a>
+                    <a href="https://etax.hebei.chinatax.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>邯郸税务网上申报</h3>
+                        <p>税务申报服务</p>
+                    </a>
+                    <a href="http://rsj.hd.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>社保企业网上申报</h3>
+                        <p>企业社保办理</p>
+                    </a>
+                    <a href="https://housefund.hd.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>公积金企业网上申报</h3>
+                        <p>企业公积金办理</p>
+                    </a>
+                    <a href="https://www.icbc.com.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>银行企业网银</h3>
+                        <p>企业网银服务</p>
+                    </a>
+                    <a href="https://www.cnipa.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>商标注册查询</h3>
+                        <p>商标申请查询</p>
+                    </a>
+                    <a href="https://www.cnipa.gov.cn/" target="_blank" rel="noopener" class="link-card">
+                        <h3>专利查询</h3>
+                        <p>专利信息查询</p>
+                    </a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- 用户留言反馈 -->
+    <section class="feedback-section">
+        <div class="container">
+            <h2 class="section-title">留言反馈</h2>
+            <p class="feedback-desc">如果您有好的建议或发现链接失效，请留言告诉我们</p>
+            <form id="feedbackForm" class="feedback-form">
+                <div class="form-group">
+                    <input type="text" id="feedbackName" placeholder="您的称呼（选填）" maxlength="20">
+                </div>
+                <div class="form-group">
+                    <input type="email" id="feedbackEmail" placeholder="联系邮箱（选填）" maxlength="50">
+                </div>
+                <div class="form-group">
+                    <textarea id="feedbackContent" placeholder="请输入您的建议或反馈..." required maxlength="500"></textarea>
+                </div>
+                <button type="submit" class="submit-btn">提交反馈</button>
+            </form>
+            <div id="feedbackList" class="feedback-list"></div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 邯郸便民导航 - 您的本地生活服务助手</p>
+            <p class="footer-links">
+                <a href="#" onclick="alert('关于我们页面建设中...'); return false;">关于我们</a>
+                <span>|</span>
+                <a href="#" onclick="alert('联系方式页面建设中...'); return false;">联系方式</a>
+                <span>|</span>
+                <a href="#" onclick="alert('免责声明页面建设中...'); return false;">免责声明</a>
+            </p>
+            <p class="disclaimer">本站仅提供链接导航服务，所有链接均指向官方网站，不承担任何法律责任</p>
+        </div>
+    </footer>
+
+    <!-- 百度联盟广告占位 -->
+    <!-- <div class="ad-container">
+        在此添加百度联盟广告代码
+    </div> -->
+
+    <!-- 返回顶部按钮 -->
+    <button id="backToTop" class="back-to-top" title="返回顶部">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

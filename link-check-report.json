@@ -1,0 +1,319 @@
+{
+  "timestamp": "2026-06-09T09:30:10.674Z",
+  "summary": {
+    "total": 51,
+    "valid": 43,
+    "invalid": 6,
+    "timeout": 1,
+    "errors": 1,
+    "validRate": "84.31%"
+  },
+  "details": [
+    {
+      "url": "http://hebei.chinatax.gov.cn/",
+      "status": "valid",
+      "statusCode": 200,
+      "message": "链接有效"
+    },
+    {
+      "url": "http://hd.hbzwfw.gov.cn/",
+      "status": "valid",
+      "statusCode": 200,
+      "message": "链接有效"
+    },
+    {
+      "url": "https://scjg.hd.gov.cn/",
+      "status": "invalid",
+      "statusCode": 502,
+      "message": "HTTP状态码: 502"
+    },
+    {
+      "url": "http://gaj.hd.gov.cn/",
+      "status": "valid",
+      "statusCode": 302,
+      "message": "链接有效"
+    },
+    {
+      "url": "https://sthj.hd.gov.cn/",
+      "status": "valid",
+      "statusCode": 200,
+      "message": "链接有效"
+    },
+    {
+      "url": "https://www.hd.gov.cn/",
+      "status": "valid",
+      "statusCode": 200,
+      "message": "链接有效"
+    },
+    {
+      "url": "https://jyj.hd.gov.cn/",
+      "status": "valid",
+      "statusCode": 302,
+      "message": "链接有效"
+    },
+    {
+      "url": "http://zrgh.hd.gov.cn/",
+      "status": "valid",
+      "statusCode": 200,
+      "message": "链接有效"
+    },
+    {
+      "url": "http://rsj.hd.gov.cn/",
+      "status": "valid",
+      "statusCode": 200,
+      "message": "链接有效"
+    },
+    {
+      "url": "https://housefund.hd.gov.cn/",
+      "status": "invalid",
+      "statusCode": 403,
+      "message": "HTTP状态码: 403"
+    },
+    {
+      "url": "http://ylbzj.hebei.gov.cn/",
+      "status": "valid",
+      "statusCode": 301,
+      "message": "链接有效"
+    },
+    {
+      "url": "https://fuwu.nhsa.gov.cn/",
+      "status": "valid",
+      "statusCode": 200,
+      "message": "链接有效"
+    },
+    {
+      "url": "https://www.hdbus.net/",
+      "status": "valid",
+      "statusCode": 200,
+      "message": "链接有效"
+    },
+    {
+      "url": "https://www.12306.cn/",
+      "status": "valid",
+      "statusCode": 200,
+      "message": "链接有效"
+    },
+    {
+      "url": "https://www.12333.gov.cn/",
+      "status": "error",
+      "statusCode": null,
+      "message": "错误: write EPROTO 20120000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:openssl\\ssl\\statem\\extensions.c:894:\n"
+    },
+    {
+      "url": "https://web.chelaile.net.cn/",
+      "status": "valid",
+      "statusCode": 200,
+      "message": "链接有效"
+    },
+    {
+      "url": "http://www.hdairport.net/",
+      "status": "valid",
+      "statusCode": 200,
+      "message": "链接有效"
+    },
+    {
+      "url": "https://he.12333.gov.cn/",
+      "status": "valid",
+      "statusCode": 200,
+      "message": "链接有效"
+    },
+    {
+      "url": "https://www.122.gov.cn/",
+      "status": "invalid",
+      "statusCode": 403,
+      "message": "HTTP状态码: 403"
+    },
+    {
+      "url": "http://jtj.hd.gov.cn/",
+      "status": "timeout",
+      "statusCode": null,
+      "message": "请求超时"
+    },
+    {
+      "url": "https://www.amap.com/",
+      "status": "valid",
+      "statusCode": 200,
+      "message": "链接有效"
+    },
+    {
+      "url": "http://www.hdsdyyy.com/",
+      "status": "valid",
+      "statusCode": 301,
+      "message": "链接有效"
+    },
+    {
+      "url": "http://www.hbgdfy.com/",
+      "status": "valid",
+      "statusCode": 301,
+      "message": "链接有效"
+    },
+    {
+      "url": "https://he.122.gov.cn/",
+      "status": "invalid",
+      "statusCode": 403,
+      "message": "HTTP状态码: 403"
+    },
+    {
+      "url": "https://www.hdszyy.cn/",
+      "status": "valid",
+      "statusCode": 200,
+      "message": "链接有效"
+    },
+    {
+      "url": "https://www.didiglobal.com/",
+      "status": "valid",
+      "statusCode": 200,
+      "message": "链接有效"
+    },
+    {
+      "url": "http://www.hdcdc.com/",
+      "status": "valid",
+      "statusCode": 200,
+      "message": "链接有效"
+    },
+    {
+      "url": "https://www.hdszxyjhyy.com/",
+      "status": "valid",
+      "statusCode": 200,
+      "message": "链接有效"
+    },
+    {
+      "url": "https://www.handanfuyou.com/",
+      "status": "valid",
+      "statusCode": 200,
+      "message": "链接有效"
+    },
+    {
+      "url": "https://www.hdzxyy.com/",
+      "status": "valid",
+      "statusCode": 200,
+      "message": "链接有效"
+    },
+    {
+      "url": "http://ntce.neea.edu.cn/",
+      "status": "valid",
+      "statusCode": 302,
+      "message": "链接有效"
+    },
+    {
+      "url": "https://www.hebeea.edu.cn/",
+      "status": "valid",
+      "statusCode": 200,
+      "message": "链接有效"
+    },
+    {
+      "url": "https://gk.hebeea.edu.cn/",
+      "status": "valid",
+      "statusCode": 200,
+      "message": "链接有效"
+    },
+    {
+      "url": "https://zk.hebeea.edu.cn/",
+      "status": "valid",
+      "statusCode": 200,
+      "message": "链接有效"
+    },
+    {
+      "url": "https://ckxx.hebeea.edu.cn/",
+      "status": "valid",
+      "statusCode": 200,
+      "message": "链接有效"
+    },
+    {
+      "url": "https://xk.hebeea.edu.cn/",
+      "status": "valid",
+      "statusCode": 200,
+      "message": "链接有效"
+    },
+    {
+      "url": "https://www.cltt.org/",
+      "status": "valid",
+      "statusCode": 200,
+      "message": "链接有效"
+    },
+    {
+      "url": "https://www.95598.cn/",
+      "status": "valid",
+      "statusCode": 302,
+      "message": "链接有效"
+    },
+    {
+      "url": "https://www.10010.com/",
+      "status": "valid",
+      "statusCode": 302,
+      "message": "链接有效"
+    },
+    {
+      "url": "http://www.hdzls.com.cn/",
+      "status": "valid",
+      "statusCode": 200,
+      "message": "链接有效"
+    },
+    {
+      "url": "https://www.meituan.com/",
+      "status": "valid",
+      "statusCode": 200,
+      "message": "链接有效"
+    },
+    {
+      "url": "https://www.ele.me/",
+      "status": "valid",
+      "statusCode": 200,
+      "message": "链接有效"
+    },
+    {
+      "url": "https://www.gsxt.gov.cn/",
+      "status": "invalid",
+      "statusCode": 521,
+      "message": "HTTP状态码: 521"
+    },
+    {
+      "url": "https://www.maoyan.com/",
+      "status": "valid",
+      "statusCode": 302,
+      "message": "链接有效"
+    },
+    {
+      "url": "https://www.kuaidi100.com/",
+      "status": "valid",
+      "statusCode": 200,
+      "message": "链接有效"
+    },
+    {
+      "url": "https://www.ctrip.com/",
+      "status": "valid",
+      "statusCode": 200,
+      "message": "链接有效"
+    },
+    {
+      "url": "http://scjg.hebei.gov.cn/",
+      "status": "valid",
+      "statusCode": 302,
+      "message": "链接有效"
+    },
+    {
+      "url": "https://www.dianping.com/",
+      "status": "valid",
+      "statusCode": 200,
+      "message": "链接有效"
+    },
+    {
+      "url": "https://etax.hebei.chinatax.gov.cn/",
+      "status": "invalid",
+      "statusCode": 403,
+      "message": "HTTP状态码: 403"
+    },
+    {
+      "url": "https://www.icbc.com.cn/",
+      "status": "valid",
+      "statusCode": 200,
+      "message": "链接有效"
+    },
+    {
+      "url": "https://www.cnipa.gov.cn/",
+      "status": "valid",
+      "statusCode": 200,
+      "message": "链接有效"
+    }
+  ]
+}

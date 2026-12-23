@@ -1,0 +1,69 @@
+[build]
+  # 无需构建命令，直接发布静态文件
+  publish = "." 
+
+# 自定义域名配置（可选）
+# [[redirects]]
+#   from = "https://your-domain.com/*"
+#   to = "https://handan.netlify.app/:splat"
+#   status = 200
+#   force = true
+
+# 性能优化配置
+[[headers]]
+  for = "/*"
+  [headers.values]
+    # 启用Gzip压缩
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    X-XSS-Protection = "1; mode=block"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    
+    # 缓存配置
+    Cache-Control = "public, max-age=31536000"
+
+[[headers]]
+  for = "/css/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000"
+
+[[headers]]
+  for = "/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000"
+
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+
+[[headers]]
+  for = "/*.svg"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000"
+
+[[headers]]
+  for = "/*.xml"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+[[headers]]
+  for = "/*.txt"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+# 404页面配置
+# [[redirects]]
+#   from = "/*"
+#   to = "/index.html"
+#   status = 404
+
+# 网站基本信息
+[context.production]
+  environment = { NODE_VERSION = "18" }
+
+[context.deploy-preview]
+  environment = { NODE_VERSION = "18" }
+
+[context.branch-deploy]
+  environment = { NODE_VERSION = "18" }

@@ -1,0 +1,17 @@
+{
+  "name": "handan-navigation-validator",
+  "version": "1.0.0",
+  "description": "邯郸便民导航站链接验证工具",
+  "main": "link-validator.js",
+  "scripts": {
+    "validate": "node link-validator.js",
+    "test": "node link-validator.js"
+  },
+  "keywords": [
+    "handan",
+    "navigation",
+    "link-validator"
+  ],
+  "author": "Handan Navigation Team",
+  "license": "MIT"
+}
